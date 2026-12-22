@@ -23,4 +23,4 @@ My main project is **Brass Souls**, a third-person action game made in Unity 6 a
 
 - [Portfolio](https://henrique-laroque.vercel.app)
 - [LinkedIn](https://www.linkedin.com/in/henrique-laroque-32b649329/)
-- henriquelaroque@outlook.com
+- henriqueslarroque@gmail.com
