@@ -7,6 +7,7 @@ My main project is **Brass Souls**, a third-person action game made in Unity 6 a
 ## Other projects
 
 - [claude-codex-taskbar](https://github.com/chiarorosa/claude-codex-taskbar/pull/9): merged pull request in an open source Rust widget for Windows. I fixed false 0% GPU readings and added two unit tests.
+- [IntegraMed](https://github.com/ricklaroque/integramed): web system for clinics in React, TypeScript, Express and PostgreSQL, made by a team of five. I worked on the front-end and the back-end, mostly connecting the two.
 - [My-Task](https://github.com/ricklaroque/My-Task): task manager in React and TypeScript, made by a team of two. I worked mostly on the front-end.
 - [Finora](https://github.com/ricklaroque/Projeto-Consultor-Financeiro): AI financial advisor, made by a team of two. I built the first version of the Express server and of the web interface.
 - [LoL image classifier](https://github.com/ricklaroque/cnn-api-aulas): web page and Node.js API around a PyTorch model with 172 classes.
